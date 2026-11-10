@@ -1,0 +1,1448 @@
+{
+ "planning_day_of_year": 172,
+ "clock": "UTC-4",
+ "crew_limit_min": 480.0,
+ "pmin_rule": "0.8 if area<=150000 km2 else 0.6",
+ "areas": [
+  {
+   "id": 1,
+   "sector": "Rapa Nui 1",
+   "mpa": "Rapa Nui",
+   "lat": -23.67,
+   "lon": -104.528,
+   "area_km2": 19089,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 579,
+   "tw_close": 1206,
+   "sunset": 1220,
+   "tau_min": {
+    "P-3ACH Orion": 13.3,
+    "C-295 Persuader": 19.2,
+    "AS365 Dauphin": 92.2
+   }
+  },
+  {
+   "id": 2,
+   "sector": "Rapa Nui 2",
+   "mpa": "Rapa Nui",
+   "lat": -23.694,
+   "lon": -106.293,
+   "area_km2": 17797,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 586,
+   "tw_close": 1214,
+   "sunset": 1227,
+   "tau_min": {
+    "P-3ACH Orion": 12.4,
+    "C-295 Persuader": 17.9,
+    "AS365 Dauphin": 85.9
+   }
+  },
+  {
+   "id": 3,
+   "sector": "Rapa Nui 3",
+   "mpa": "Rapa Nui",
+   "lat": -24.535,
+   "lon": -104.355,
+   "area_km2": 20682,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 580,
+   "tw_close": 1203,
+   "sunset": 1217,
+   "tau_min": {
+    "P-3ACH Orion": 14.4,
+    "C-295 Persuader": 20.8,
+    "AS365 Dauphin": 99.9
+   }
+  },
+  {
+   "id": 4,
+   "sector": "Rapa Nui 4",
+   "mpa": "Rapa Nui",
+   "lat": -24.777,
+   "lon": -102.702,
+   "area_km2": 19737,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 574,
+   "tw_close": 1196,
+   "sunset": 1210,
+   "tau_min": {
+    "P-3ACH Orion": 13.7,
+    "C-295 Persuader": 19.9,
+    "AS365 Dauphin": 95.3
+   }
+  },
+  {
+   "id": 5,
+   "sector": "Rapa Nui 5",
+   "mpa": "Rapa Nui",
+   "lat": -24.964,
+   "lon": -106.519,
+   "area_km2": 35489,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 590,
+   "tw_close": 1200,
+   "sunset": 1225,
+   "tau_min": {
+    "P-3ACH Orion": 24.7,
+    "C-295 Persuader": 35.7,
+    "AS365 Dauphin": 171.4
+   }
+  },
+  {
+   "id": 6,
+   "sector": "Rapa Nui 6",
+   "mpa": "Rapa Nui",
+   "lat": -25.0,
+   "lon": -110.42,
+   "area_km2": 45401,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 606,
+   "tw_close": 1209,
+   "sunset": 1240,
+   "tau_min": {
+    "P-3ACH Orion": 31.6,
+    "C-295 Persuader": 45.7,
+    "AS365 Dauphin": 219.2
+   }
+  },
+  {
+   "id": 7,
+   "sector": "Rapa Nui 7",
+   "mpa": "Rapa Nui",
+   "lat": -25.019,
+   "lon": -108.413,
+   "area_km2": 47743,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 598,
+   "tw_close": 1199,
+   "sunset": 1232,
+   "tau_min": {
+    "P-3ACH Orion": 33.2,
+    "C-295 Persuader": 48.0,
+    "AS365 Dauphin": 230.5
+   }
+  },
+  {
+   "id": 8,
+   "sector": "Rapa Nui 8",
+   "mpa": "Rapa Nui",
+   "lat": -25.273,
+   "lon": -111.956,
+   "area_km2": 15016,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 612,
+   "tw_close": 1236,
+   "sunset": 1246,
+   "tau_min": {
+    "P-3ACH Orion": 10.4,
+    "C-295 Persuader": 15.1,
+    "AS365 Dauphin": 72.5
+   }
+  },
+  {
+   "id": 9,
+   "sector": "Rapa Nui 9",
+   "mpa": "Rapa Nui",
+   "lat": -26.788,
+   "lon": -112.303,
+   "area_km2": 32266,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 617,
+   "tw_close": 1222,
+   "sunset": 1244,
+   "tau_min": {
+    "P-3ACH Orion": 22.4,
+    "C-295 Persuader": 32.5,
+    "AS365 Dauphin": 155.8
+   }
+  },
+  {
+   "id": 10,
+   "sector": "Rapa Nui 10",
+   "mpa": "Rapa Nui",
+   "lat": -26.817,
+   "lon": -110.477,
+   "area_km2": 41300,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 610,
+   "tw_close": 1208,
+   "sunset": 1237,
+   "tau_min": {
+    "P-3ACH Orion": 28.7,
+    "C-295 Persuader": 41.5,
+    "AS365 Dauphin": 199.4
+   }
+  },
+  {
+   "id": 11,
+   "sector": "Rapa Nui 11",
+   "mpa": "Rapa Nui",
+   "lat": -26.846,
+   "lon": -108.425,
+   "area_km2": 41141,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 602,
+   "tw_close": 1200,
+   "sunset": 1228,
+   "tau_min": {
+    "P-3ACH Orion": 28.6,
+    "C-295 Persuader": 41.4,
+    "AS365 Dauphin": 198.6
+   }
+  },
+  {
+   "id": 12,
+   "sector": "Rapa Nui 12",
+   "mpa": "Rapa Nui",
+   "lat": -26.864,
+   "lon": -106.453,
+   "area_km2": 38264,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 594,
+   "tw_close": 1194,
+   "sunset": 1221,
+   "tau_min": {
+    "P-3ACH Orion": 26.6,
+    "C-295 Persuader": 38.5,
+    "AS365 Dauphin": 184.8
+   }
+  },
+  {
+   "id": 13,
+   "sector": "Rapa Nui 13",
+   "mpa": "Rapa Nui",
+   "lat": -28.468,
+   "lon": -112.224,
+   "area_km2": 26032,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 620,
+   "tw_close": 1222,
+   "sunset": 1240,
+   "tau_min": {
+    "P-3ACH Orion": 18.1,
+    "C-295 Persuader": 26.2,
+    "AS365 Dauphin": 125.7
+   }
+  },
+  {
+   "id": 14,
+   "sector": "Rapa Nui 14",
+   "mpa": "Rapa Nui",
+   "lat": -28.644,
+   "lon": -110.528,
+   "area_km2": 41300,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 614,
+   "tw_close": 1204,
+   "sunset": 1233,
+   "tau_min": {
+    "P-3ACH Orion": 28.7,
+    "C-295 Persuader": 41.5,
+    "AS365 Dauphin": 199.4
+   }
+  },
+  {
+   "id": 15,
+   "sector": "Rapa Nui 15",
+   "mpa": "Rapa Nui",
+   "lat": -28.673,
+   "lon": -106.5,
+   "area_km2": 55757,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 598,
+   "tw_close": 1178,
+   "sunset": 1217,
+   "tau_min": {
+    "P-3ACH Orion": 38.8,
+    "C-295 Persuader": 56.1,
+    "AS365 Dauphin": 269.2
+   }
+  },
+  {
+   "id": 16,
+   "sector": "Rapa Nui 16",
+   "mpa": "Rapa Nui",
+   "lat": -28.674,
+   "lon": -108.445,
+   "area_km2": 41300,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 606,
+   "tw_close": 1196,
+   "sunset": 1224,
+   "tau_min": {
+    "P-3ACH Orion": 28.7,
+    "C-295 Persuader": 41.5,
+    "AS365 Dauphin": 199.4
+   }
+  },
+  {
+   "id": 17,
+   "sector": "Rapa Nui 17",
+   "mpa": "Rapa Nui",
+   "lat": -29.968,
+   "lon": -110.445,
+   "area_km2": 17689,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 617,
+   "tw_close": 1217,
+   "sunset": 1229,
+   "tau_min": {
+    "P-3ACH Orion": 12.3,
+    "C-295 Persuader": 17.8,
+    "AS365 Dauphin": 85.4
+   }
+  },
+  {
+   "id": 18,
+   "sector": "Rapa Nui 18",
+   "mpa": "Rapa Nui",
+   "lat": -29.999,
+   "lon": -108.573,
+   "area_km2": 22201,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 609,
+   "tw_close": 1206,
+   "sunset": 1222,
+   "tau_min": {
+    "P-3ACH Orion": 15.4,
+    "C-295 Persuader": 22.3,
+    "AS365 Dauphin": 107.2
+   }
+  },
+  {
+   "id": 19,
+   "sector": "Juan Fernandez NP 1",
+   "mpa": "Juan Fernandez NP",
+   "lat": -31.412,
+   "lon": -82.529,
+   "area_km2": 19820,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 508,
+   "tw_close": 1101,
+   "sunset": 1114,
+   "tau_min": {
+    "P-3ACH Orion": 13.8,
+    "C-295 Persuader": 19.9,
+    "AS365 Dauphin": 95.7
+   }
+  },
+  {
+   "id": 20,
+   "sector": "Juan Fernandez NP 2",
+   "mpa": "Juan Fernandez NP",
+   "lat": -32.75,
+   "lon": -82.442,
+   "area_km2": 49669,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 511,
+   "tw_close": 1076,
+   "sunset": 1111,
+   "tau_min": {
+    "P-3ACH Orion": 34.5,
+    "C-295 Persuader": 50.0,
+    "AS365 Dauphin": 239.8
+   }
+  },
+  {
+   "id": 21,
+   "sector": "Juan Fernandez NP 3",
+   "mpa": "Juan Fernandez NP",
+   "lat": -32.818,
+   "lon": -84.019,
+   "area_km2": 20674,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 518,
+   "tw_close": 1103,
+   "sunset": 1117,
+   "tau_min": {
+    "P-3ACH Orion": 14.4,
+    "C-295 Persuader": 20.8,
+    "AS365 Dauphin": 99.8
+   }
+  },
+  {
+   "id": 22,
+   "sector": "Juan Fernandez NP 4",
+   "mpa": "Juan Fernandez NP",
+   "lat": -34.412,
+   "lon": -84.103,
+   "area_km2": 24069,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 522,
+   "tw_close": 1096,
+   "sunset": 1113,
+   "tau_min": {
+    "P-3ACH Orion": 16.7,
+    "C-295 Persuader": 24.2,
+    "AS365 Dauphin": 116.2
+   }
+  },
+  {
+   "id": 23,
+   "sector": "Juan Fernandez NP 5",
+   "mpa": "Juan Fernandez NP",
+   "lat": -34.5,
+   "lon": -82.465,
+   "area_km2": 37866,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 516,
+   "tw_close": 1080,
+   "sunset": 1106,
+   "tau_min": {
+    "P-3ACH Orion": 26.3,
+    "C-295 Persuader": 38.1,
+    "AS365 Dauphin": 182.8
+   }
+  },
+  {
+   "id": 24,
+   "sector": "Juan Fernandez NP 6",
+   "mpa": "Juan Fernandez NP",
+   "lat": -34.642,
+   "lon": -80.375,
+   "area_km2": 31511,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 508,
+   "tw_close": 1076,
+   "sunset": 1098,
+   "tau_min": {
+    "P-3ACH Orion": 21.9,
+    "C-295 Persuader": 31.7,
+    "AS365 Dauphin": 152.1
+   }
+  },
+  {
+   "id": 25,
+   "sector": "Juan Fernandez NP 7",
+   "mpa": "Juan Fernandez NP",
+   "lat": -34.671,
+   "lon": -78.808,
+   "area_km2": 13506,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 502,
+   "tw_close": 1082,
+   "sunset": 1091,
+   "tau_min": {
+    "P-3ACH Orion": 9.4,
+    "C-295 Persuader": 13.6,
+    "AS365 Dauphin": 65.2
+   }
+  },
+  {
+   "id": 26,
+   "sector": "Juan Fernandez NP 8",
+   "mpa": "Juan Fernandez NP",
+   "lat": -35.972,
+   "lon": -82.442,
+   "area_km2": 25621,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 520,
+   "tw_close": 1085,
+   "sunset": 1102,
+   "tau_min": {
+    "P-3ACH Orion": 17.8,
+    "C-295 Persuader": 25.8,
+    "AS365 Dauphin": 123.7
+   }
+  },
+  {
+   "id": 27,
+   "sector": "Juan Fernandez NP 9",
+   "mpa": "Juan Fernandez NP",
+   "lat": -36.004,
+   "lon": -80.321,
+   "area_km2": 27161,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 511,
+   "tw_close": 1075,
+   "sunset": 1094,
+   "tau_min": {
+    "P-3ACH Orion": 18.9,
+    "C-295 Persuader": 27.3,
+    "AS365 Dauphin": 131.1
+   }
+  },
+  {
+   "id": 28,
+   "sector": "Juan Fernandez NP 10",
+   "mpa": "Juan Fernandez NP",
+   "lat": -36.006,
+   "lon": -78.64,
+   "area_km2": 15166,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 505,
+   "tw_close": 1077,
+   "sunset": 1087,
+   "tau_min": {
+    "P-3ACH Orion": 10.5,
+    "C-295 Persuader": 15.3,
+    "AS365 Dauphin": 73.2
+   }
+  },
+  {
+   "id": 29,
+   "sector": "Diego Ramirez-Paso Drake 1",
+   "mpa": "Diego Ramirez-Paso Drake",
+   "lat": -57.456,
+   "lon": -70.867,
+   "area_km2": 45228,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 567,
+   "tw_close": 931,
+   "sunset": 963,
+   "tau_min": {
+    "P-3ACH Orion": 31.4,
+    "C-295 Persuader": 45.5,
+    "AS365 Dauphin": 218.4
+   }
+  },
+  {
+   "id": 30,
+   "sector": "Diego Ramirez-Paso Drake 2",
+   "mpa": "Diego Ramirez-Paso Drake",
+   "lat": -57.462,
+   "lon": -73.268,
+   "area_km2": 33104,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 577,
+   "tw_close": 949,
+   "sunset": 972,
+   "tau_min": {
+    "P-3ACH Orion": 23.0,
+    "C-295 Persuader": 33.3,
+    "AS365 Dauphin": 159.8
+   }
+  },
+  {
+   "id": 31,
+   "sector": "Diego Ramirez-Paso Drake 3",
+   "mpa": "Diego Ramirez-Paso Drake",
+   "lat": -57.524,
+   "lon": -68.427,
+   "area_km2": 19763,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 558,
+   "tw_close": 939,
+   "sunset": 952,
+   "tau_min": {
+    "P-3ACH Orion": 13.7,
+    "C-295 Persuader": 19.9,
+    "AS365 Dauphin": 95.4
+   }
+  },
+  {
+   "id": 32,
+   "sector": "Diego Ramirez-Paso Drake 4",
+   "mpa": "Diego Ramirez-Paso Drake",
+   "lat": -58.974,
+   "lon": -70.722,
+   "area_km2": 27493,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 579,
+   "tw_close": 930,
+   "sunset": 950,
+   "tau_min": {
+    "P-3ACH Orion": 19.1,
+    "C-295 Persuader": 27.7,
+    "AS365 Dauphin": 132.7
+   }
+  },
+  {
+   "id": 33,
+   "sector": "Diego Ramirez-Paso Drake 5",
+   "mpa": "Diego Ramirez-Paso Drake",
+   "lat": -59.047,
+   "lon": -68.32,
+   "area_km2": 17637,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 570,
+   "tw_close": 927,
+   "sunset": 939,
+   "tau_min": {
+    "P-3ACH Orion": 12.3,
+    "C-295 Persuader": 17.7,
+    "AS365 Dauphin": 85.2
+   }
+  },
+  {
+   "id": 34,
+   "sector": "Motu Motiro Hiva 1",
+   "mpa": "Motu Motiro Hiva",
+   "lat": -25.532,
+   "lon": -105.379,
+   "area_km2": 24876,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 587,
+   "tw_close": 1202,
+   "sunset": 1219,
+   "tau_min": {
+    "P-3ACH Orion": 17.3,
+    "C-295 Persuader": 25.0,
+    "AS365 Dauphin": 120.1
+   }
+  },
+  {
+   "id": 35,
+   "sector": "Motu Motiro Hiva 2",
+   "mpa": "Motu Motiro Hiva",
+   "lat": -25.651,
+   "lon": -103.953,
+   "area_km2": 38606,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 581,
+   "tw_close": 1186,
+   "sunset": 1213,
+   "tau_min": {
+    "P-3ACH Orion": 26.8,
+    "C-295 Persuader": 38.8,
+    "AS365 Dauphin": 186.4
+   }
+  },
+  {
+   "id": 36,
+   "sector": "Motu Motiro Hiva 3",
+   "mpa": "Motu Motiro Hiva",
+   "lat": -27.04,
+   "lon": -102.476,
+   "area_km2": 17654,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 578,
+   "tw_close": 1192,
+   "sunset": 1204,
+   "tau_min": {
+    "P-3ACH Orion": 12.3,
+    "C-295 Persuader": 17.8,
+    "AS365 Dauphin": 85.2
+   }
+  },
+  {
+   "id": 37,
+   "sector": "Motu Motiro Hiva 4",
+   "mpa": "Motu Motiro Hiva",
+   "lat": -27.151,
+   "lon": -103.936,
+   "area_km2": 37575,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 584,
+   "tw_close": 1184,
+   "sunset": 1210,
+   "tau_min": {
+    "P-3ACH Orion": 26.1,
+    "C-295 Persuader": 37.8,
+    "AS365 Dauphin": 181.4
+   }
+  },
+  {
+   "id": 38,
+   "sector": "Motu Motiro Hiva 5",
+   "mpa": "Motu Motiro Hiva",
+   "lat": -28.475,
+   "lon": -104.044,
+   "area_km2": 31589,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 588,
+   "tw_close": 1185,
+   "sunset": 1207,
+   "tau_min": {
+    "P-3ACH Orion": 22.0,
+    "C-295 Persuader": 31.8,
+    "AS365 Dauphin": 152.5
+   }
+  },
+  {
+   "id": 39,
+   "sector": "Nazca-Desventuradas 1",
+   "mpa": "Nazca-Desventuradas",
+   "lat": -23.749,
+   "lon": -80.877,
+   "area_km2": 28578,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 485,
+   "tw_close": 1105,
+   "sunset": 1125,
+   "tau_min": {
+    "P-3ACH Orion": 19.9,
+    "C-295 Persuader": 28.7,
+    "AS365 Dauphin": 138.0
+   }
+  },
+  {
+   "id": 40,
+   "sector": "Nazca-Desventuradas 2",
+   "mpa": "Nazca-Desventuradas",
+   "lat": -23.768,
+   "lon": -79.088,
+   "area_km2": 34756,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 478,
+   "tw_close": 1093,
+   "sunset": 1118,
+   "tau_min": {
+    "P-3ACH Orion": 24.2,
+    "C-295 Persuader": 35.0,
+    "AS365 Dauphin": 167.8
+   }
+  },
+  {
+   "id": 41,
+   "sector": "Nazca-Desventuradas 3",
+   "mpa": "Nazca-Desventuradas",
+   "lat": -25.29,
+   "lon": -80.941,
+   "area_km2": 37564,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 488,
+   "tw_close": 1096,
+   "sunset": 1122,
+   "tau_min": {
+    "P-3ACH Orion": 26.1,
+    "C-295 Persuader": 37.8,
+    "AS365 Dauphin": 181.4
+   }
+  },
+  {
+   "id": 42,
+   "sector": "Nazca-Desventuradas 4",
+   "mpa": "Nazca-Desventuradas",
+   "lat": -25.29,
+   "lon": -79.014,
+   "area_km2": 37564,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 481,
+   "tw_close": 1088,
+   "sunset": 1114,
+   "tau_min": {
+    "P-3ACH Orion": 26.1,
+    "C-295 Persuader": 37.8,
+    "AS365 Dauphin": 181.4
+   }
+  },
+  {
+   "id": 43,
+   "sector": "Nazca-Desventuradas 5",
+   "mpa": "Nazca-Desventuradas",
+   "lat": -25.322,
+   "lon": -82.722,
+   "area_km2": 39192,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 495,
+   "tw_close": 1102,
+   "sunset": 1129,
+   "tau_min": {
+    "P-3ACH Orion": 27.2,
+    "C-295 Persuader": 39.4,
+    "AS365 Dauphin": 189.2
+   }
+  },
+  {
+   "id": 44,
+   "sector": "Nazca-Desventuradas 6",
+   "mpa": "Nazca-Desventuradas",
+   "lat": -25.327,
+   "lon": -77.243,
+   "area_km2": 42658,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 474,
+   "tw_close": 1077,
+   "sunset": 1107,
+   "tau_min": {
+    "P-3ACH Orion": 29.7,
+    "C-295 Persuader": 42.9,
+    "AS365 Dauphin": 206.0
+   }
+  },
+  {
+   "id": 45,
+   "sector": "Nazca-Desventuradas 7",
+   "mpa": "Nazca-Desventuradas",
+   "lat": -26.725,
+   "lon": -81.213,
+   "area_km2": 36172,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 492,
+   "tw_close": 1095,
+   "sunset": 1120,
+   "tau_min": {
+    "P-3ACH Orion": 25.1,
+    "C-295 Persuader": 36.4,
+    "AS365 Dauphin": 174.6
+   }
+  },
+  {
+   "id": 46,
+   "sector": "Nazca-Desventuradas 8",
+   "mpa": "Nazca-Desventuradas",
+   "lat": -26.969,
+   "lon": -82.793,
+   "area_km2": 44031,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 499,
+   "tw_close": 1095,
+   "sunset": 1126,
+   "tau_min": {
+    "P-3ACH Orion": 30.6,
+    "C-295 Persuader": 44.3,
+    "AS365 Dauphin": 212.6
+   }
+  },
+  {
+   "id": 47,
+   "sector": "Bahía Moreno - La Rinconada",
+   "mpa": "Bahía Moreno - La Rinconada",
+   "lat": -23.479,
+   "lon": -70.499,
+   "area_km2": 2,
+   "importance": 3,
+   "pmin": 0.8,
+   "score": 12,
+   "tw_open": 443,
+   "tw_close": 1084,
+   "sunset": 1084,
+   "tau_min": {
+    "P-3ACH Orion": 0.0,
+    "C-295 Persuader": 0.0,
+    "AS365 Dauphin": 0.0
+   }
+  },
+  {
+   "id": 48,
+   "sector": "Estero de Quitralco",
+   "mpa": "Estero de Quitralco",
+   "lat": -45.7,
+   "lon": -73.36,
+   "area_km2": 163,
+   "importance": 3,
+   "pmin": 0.8,
+   "score": 12,
+   "tw_open": 515,
+   "tw_close": 1035,
+   "sunset": 1035,
+   "tau_min": {
+    "P-3ACH Orion": 0.1,
+    "C-295 Persuader": 0.2,
+    "AS365 Dauphin": 0.8
+   }
+  },
+  {
+   "id": 49,
+   "sector": "Pullinque",
+   "mpa": "Pullinque",
+   "lat": -41.836,
+   "lon": -73.95,
+   "area_km2": 7,
+   "importance": 3,
+   "pmin": 0.8,
+   "score": 12,
+   "tw_open": 503,
+   "tw_close": 1051,
+   "sunset": 1051,
+   "tau_min": {
+    "P-3ACH Orion": 0.0,
+    "C-295 Persuader": 0.0,
+    "AS365 Dauphin": 0.0
+   }
+  },
+  {
+   "id": 50,
+   "sector": "Putemún",
+   "mpa": "Putemún",
+   "lat": -42.454,
+   "lon": -73.736,
+   "area_km2": 7,
+   "importance": 3,
+   "pmin": 0.8,
+   "score": 12,
+   "tw_open": 504,
+   "tw_close": 1048,
+   "sunset": 1048,
+   "tau_min": {
+    "P-3ACH Orion": 0.0,
+    "C-295 Persuader": 0.0,
+    "AS365 Dauphin": 0.0
+   }
+  },
+  {
+   "id": 51,
+   "sector": "Isla Chañaral",
+   "mpa": "Isla Chañaral",
+   "lat": -29.033,
+   "lon": -71.579,
+   "area_km2": 19,
+   "importance": 3,
+   "pmin": 0.8,
+   "score": 12,
+   "tw_open": 459,
+   "tw_close": 1076,
+   "sunset": 1076,
+   "tau_min": {
+    "P-3ACH Orion": 0.0,
+    "C-295 Persuader": 0.0,
+    "AS365 Dauphin": 0.1
+   }
+  },
+  {
+   "id": 52,
+   "sector": "Islas Choros - Damas",
+   "mpa": "Islas Choros - Damas",
+   "lat": -29.253,
+   "lon": -71.534,
+   "area_km2": 31,
+   "importance": 3,
+   "pmin": 0.8,
+   "score": 12,
+   "tw_open": 459,
+   "tw_close": 1075,
+   "sunset": 1075,
+   "tau_min": {
+    "P-3ACH Orion": 0.0,
+    "C-295 Persuader": 0.0,
+    "AS365 Dauphin": 0.1
+   }
+  },
+  {
+   "id": 53,
+   "sector": "Kawésqar (RN)",
+   "mpa": "Kawésqar (RN)",
+   "lat": -52.4,
+   "lon": -74.019,
+   "area_km2": 27341,
+   "importance": 4,
+   "pmin": 0.8,
+   "score": 16,
+   "tw_open": 547,
+   "tw_close": 988,
+   "sunset": 1007,
+   "tau_min": {
+    "P-3ACH Orion": 19.0,
+    "C-295 Persuader": 27.5,
+    "AS365 Dauphin": 132.0
+   }
+  },
+  {
+   "id": 54,
+   "sector": "Bahía Lomas",
+   "mpa": "Bahía Lomas",
+   "lat": -52.578,
+   "lon": -69.086,
+   "area_km2": 617,
+   "importance": 3,
+   "pmin": 0.8,
+   "score": 12,
+   "tw_open": 529,
+   "tw_close": 986,
+   "sunset": 987,
+   "tau_min": {
+    "P-3ACH Orion": 0.4,
+    "C-295 Persuader": 0.6,
+    "AS365 Dauphin": 3.0
+   }
+  },
+  {
+   "id": 55,
+   "sector": "Piedra del Viento y Topocalma",
+   "mpa": "Piedra del Viento y Topocalma",
+   "lat": -34.12,
+   "lon": -71.998,
+   "area_km2": 16,
+   "importance": 3,
+   "pmin": 0.8,
+   "score": 12,
+   "tw_open": 473,
+   "tw_close": 1066,
+   "sunset": 1066,
+   "tau_min": {
+    "P-3ACH Orion": 0.0,
+    "C-295 Persuader": 0.0,
+    "AS365 Dauphin": 0.1
+   }
+  },
+  {
+   "id": 56,
+   "sector": "Montes submarinos Crusoe y Selkirk",
+   "mpa": "Montes submarinos Crusoe y Selkirk",
+   "lat": -33.734,
+   "lon": -79.752,
+   "area_km2": 1079,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 503,
+   "tw_close": 1097,
+   "sunset": 1098,
+   "tau_min": {
+    "P-3ACH Orion": 0.8,
+    "C-295 Persuader": 1.1,
+    "AS365 Dauphin": 5.2
+   }
+  },
+  {
+   "id": 57,
+   "sector": "Seno Almirantazgo",
+   "mpa": "Seno Almirantazgo",
+   "lat": -54.403,
+   "lon": -69.479,
+   "area_km2": 751,
+   "importance": 4,
+   "pmin": 0.8,
+   "score": 16,
+   "tw_open": 541,
+   "tw_close": 977,
+   "sunset": 978,
+   "tau_min": {
+    "P-3ACH Orion": 0.5,
+    "C-295 Persuader": 0.8,
+    "AS365 Dauphin": 3.6
+   }
+  },
+  {
+   "id": 58,
+   "sector": "Tortel",
+   "mpa": "Tortel",
+   "lat": -47.371,
+   "lon": -75.019,
+   "area_km2": 6702,
+   "importance": 4,
+   "pmin": 0.8,
+   "score": 16,
+   "tw_open": 528,
+   "tw_close": 1030,
+   "sunset": 1035,
+   "tau_min": {
+    "P-3ACH Orion": 4.7,
+    "C-295 Persuader": 6.7,
+    "AS365 Dauphin": 32.4
+   }
+  },
+  {
+   "id": 59,
+   "sector": "Mar de Juan Fernández",
+   "mpa": "Mar de Juan Fernández",
+   "lat": -33.621,
+   "lon": -78.754,
+   "area_km2": 23960,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 499,
+   "tw_close": 1077,
+   "sunset": 1094,
+   "tau_min": {
+    "P-3ACH Orion": 16.7,
+    "C-295 Persuader": 24.1,
+    "AS365 Dauphin": 115.7
+   }
+  },
+  {
+   "id": 60,
+   "sector": "Tictoc-Golfo Corcovado",
+   "mpa": "Tictoc-Golfo Corcovado",
+   "lat": -43.584,
+   "lon": -73.258,
+   "area_km2": 1013,
+   "importance": 5,
+   "pmin": 0.8,
+   "score": 20,
+   "tw_open": 506,
+   "tw_close": 1042,
+   "sunset": 1042,
+   "tau_min": {
+    "P-3ACH Orion": 0.7,
+    "C-295 Persuader": 1.0,
+    "AS365 Dauphin": 4.9
+   }
+  },
+  {
+   "id": 61,
+   "sector": "La Puntilla – Playa Chinchorro",
+   "mpa": "La Puntilla – Playa Chinchorro",
+   "lat": -18.465,
+   "lon": -70.313,
+   "area_km2": 1,
+   "importance": 3,
+   "pmin": 0.8,
+   "score": 12,
+   "tw_open": 432,
+   "tw_close": 1093,
+   "sunset": 1093,
+   "tau_min": {
+    "P-3ACH Orion": 0.0,
+    "C-295 Persuader": 0.0,
+    "AS365 Dauphin": 0.0
+   }
+  },
+  {
+   "id": 62,
+   "sector": "Archipiélago de Humboldt",
+   "mpa": "Archipiélago de Humboldt",
+   "lat": -29.355,
+   "lon": -71.716,
+   "area_km2": 5756,
+   "importance": 4,
+   "pmin": 0.8,
+   "score": 16,
+   "tw_open": 460,
+   "tw_close": 1072,
+   "sunset": 1076,
+   "tau_min": {
+    "P-3ACH Orion": 4.0,
+    "C-295 Persuader": 5.8,
+    "AS365 Dauphin": 27.8
+   }
+  },
+  {
+   "id": 63,
+   "sector": "Mar de Pisagua",
+   "mpa": "Mar de Pisagua",
+   "lat": -19.572,
+   "lon": -70.262,
+   "area_km2": 735,
+   "importance": 4,
+   "pmin": 0.8,
+   "score": 16,
+   "tw_open": 434,
+   "tw_close": 1090,
+   "sunset": 1091,
+   "tau_min": {
+    "P-3ACH Orion": 0.5,
+    "C-295 Persuader": 0.7,
+    "AS365 Dauphin": 3.5
+   }
+  },
+  {
+   "id": 64,
+   "sector": "Francisco Coloane (AM)",
+   "mpa": "Francisco Coloane (AM)",
+   "lat": -53.649,
+   "lon": -72.271,
+   "area_km2": 670,
+   "importance": 4,
+   "pmin": 0.8,
+   "score": 16,
+   "tw_open": 547,
+   "tw_close": 993,
+   "sunset": 993,
+   "tau_min": {
+    "P-3ACH Orion": 0.5,
+    "C-295 Persuader": 0.7,
+    "AS365 Dauphin": 3.2
+   }
+  },
+  {
+   "id": 65,
+   "sector": "Las Cruces",
+   "mpa": "Las Cruces",
+   "lat": -33.504,
+   "lon": -71.633,
+   "area_km2": 1,
+   "importance": 4,
+   "pmin": 0.8,
+   "score": 16,
+   "tw_open": 470,
+   "tw_close": 1066,
+   "sunset": 1066,
+   "tau_min": {
+    "P-3ACH Orion": 0.0,
+    "C-295 Persuader": 0.0,
+    "AS365 Dauphin": 0.0
+   }
+  },
+  {
+   "id": 66,
+   "sector": "Lafken Mapu Lahual",
+   "mpa": "Lafken Mapu Lahual",
+   "lat": -40.717,
+   "lon": -73.844,
+   "area_km2": 40,
+   "importance": 4,
+   "pmin": 0.8,
+   "score": 16,
+   "tw_open": 499,
+   "tw_close": 1054,
+   "sunset": 1054,
+   "tau_min": {
+    "P-3ACH Orion": 0.0,
+    "C-295 Persuader": 0.0,
+    "AS365 Dauphin": 0.2
+   }
+  },
+  {
+   "id": 67,
+   "sector": "Fiordo Comau- San Ignacio de Huinay",
+   "mpa": "Fiordo Comau- San Ignacio de Huinay",
+   "lat": -42.361,
+   "lon": -72.438,
+   "area_km2": 4,
+   "importance": 4,
+   "pmin": 0.8,
+   "score": 16,
+   "tw_open": 499,
+   "tw_close": 1043,
+   "sunset": 1043,
+   "tau_min": {
+    "P-3ACH Orion": 0.0,
+    "C-295 Persuader": 0.0,
+    "AS365 Dauphin": 0.0
+   }
+  },
+  {
+   "id": 68,
+   "sector": "Punta Morro - Desembocadura Río Copiapó - Isla grande de Atacama",
+   "mpa": "Punta Morro - Desembocadura Río Copiapó - Isla grande de Atacama",
+   "lat": -27.197,
+   "lon": -70.961,
+   "area_km2": 24,
+   "importance": 4,
+   "pmin": 0.8,
+   "score": 16,
+   "tw_open": 453,
+   "tw_close": 1078,
+   "sunset": 1078,
+   "tau_min": {
+    "P-3ACH Orion": 0.0,
+    "C-295 Persuader": 0.0,
+    "AS365 Dauphin": 0.1
+   }
+  },
+  {
+   "id": 69,
+   "sector": "Pitipalena - Añihue",
+   "mpa": "Pitipalena - Añihue",
+   "lat": -43.83,
+   "lon": -73.009,
+   "area_km2": 244,
+   "importance": 4,
+   "pmin": 0.8,
+   "score": 16,
+   "tw_open": 506,
+   "tw_close": 1040,
+   "sunset": 1040,
+   "tau_min": {
+    "P-3ACH Orion": 0.2,
+    "C-295 Persuader": 0.2,
+    "AS365 Dauphin": 1.2
+   }
+  }
+ ],
+ "bases": [
+  {
+   "id": 70,
+   "name": "Iquique",
+   "lat": -20.53527777777778,
+   "lon": -70.18138888888889
+  },
+  {
+   "id": 71,
+   "name": "Concon (Torquemada)",
+   "lat": -32.94972222222222,
+   "lon": -71.4786111111111
+  },
+  {
+   "id": 72,
+   "name": "Maquehue (Temuco)",
+   "lat": -38.76694444444444,
+   "lon": -72.63722222222223
+  },
+  {
+   "id": 73,
+   "name": "Puerto Montt (El Tepual)",
+   "lat": -41.4389,
+   "lon": -73.094
+  },
+  {
+   "id": 74,
+   "name": "Punta Arenas",
+   "lat": -53.0025,
+   "lon": -70.85444444444444
+  },
+  {
+   "id": 75,
+   "name": "Puerto Williams",
+   "lat": -54.9311,
+   "lon": -67.6263
+  },
+  {
+   "id": 76,
+   "name": "Mataveri (Rapa Nui)",
+   "lat": -27.165,
+   "lon": -109.422
+  }
+ ],
+ "aircraft": [
+  {
+   "idx": 0,
+   "cls": "P-3ACH Orion",
+   "base": "Concon (Torquemada)",
+   "endurance_min": 720.0,
+   "route_limit_min": 480.0,
+   "speed_kmh": 463.0,
+   "rho_km": 150.0
+  },
+  {
+   "idx": 1,
+   "cls": "P-3ACH Orion",
+   "base": "Concon (Torquemada)",
+   "endurance_min": 720.0,
+   "route_limit_min": 480.0,
+   "speed_kmh": 463.0,
+   "rho_km": 150.0
+  },
+  {
+   "idx": 2,
+   "cls": "P-3ACH Orion",
+   "base": "Mataveri (Rapa Nui)",
+   "endurance_min": 720.0,
+   "route_limit_min": 480.0,
+   "speed_kmh": 463.0,
+   "rho_km": 150.0
+  },
+  {
+   "idx": 3,
+   "cls": "C-295 Persuader",
+   "base": "Iquique",
+   "endurance_min": 480.0,
+   "route_limit_min": 480.0,
+   "speed_kmh": 480.0,
+   "rho_km": 100.0
+  },
+  {
+   "idx": 4,
+   "cls": "C-295 Persuader",
+   "base": "Puerto Montt (El Tepual)",
+   "endurance_min": 480.0,
+   "route_limit_min": 480.0,
+   "speed_kmh": 480.0,
+   "rho_km": 100.0
+  },
+  {
+   "idx": 5,
+   "cls": "C-295 Persuader",
+   "base": "Punta Arenas",
+   "endurance_min": 480.0,
+   "route_limit_min": 480.0,
+   "speed_kmh": 480.0,
+   "rho_km": 100.0
+  },
+  {
+   "idx": 6,
+   "cls": "AS365 Dauphin",
+   "base": "Puerto Montt (El Tepual)",
+   "endurance_min": 240.0,
+   "route_limit_min": 240.0,
+   "speed_kmh": 250.0,
+   "rho_km": 40.0
+  },
+  {
+   "idx": 7,
+   "cls": "AS365 Dauphin",
+   "base": "Punta Arenas",
+   "endurance_min": 240.0,
+   "route_limit_min": 240.0,
+   "speed_kmh": 250.0,
+   "rho_km": 40.0
+  },
+  {
+   "idx": 8,
+   "cls": "AS365 Dauphin",
+   "base": "Puerto Williams",
+   "endurance_min": 240.0,
+   "route_limit_min": 240.0,
+   "speed_kmh": 250.0,
+   "rho_km": 40.0
+  }
+ ],
+ "projection": "azimuthal equidistant, centre = mean of all points",
+ "koopman": "tau = -A ln(1-Pmin)/(2 rho v)"
+}

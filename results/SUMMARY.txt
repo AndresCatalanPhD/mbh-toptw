@@ -96,3 +96,7 @@ real_chile   MILP  5 14  5  196.0  196.0 0.00  4.61        optimal
 ==============================================================================
 # case study (version 2, official MPA areas): optimum 196 of 228 by complete enumeration; 8 optimal plans (4 with four aircraft, 4 with five);
 # best with three aircraft 168; total flight time of the optimal plans 1675.6-1749.5 min. Run on colab-2cpu, Gurobi 13.0.3, 2026-10-31.
+
+# extended case study (real_chile_large: 69 nodes, 9 aircraft, 7 bases), colab-2cpu, Gurobi 13.0.3, 2026-11-09:
+#   MILP 908 (bound 1264, time limit 3600 s); CG 944 (Lagrangian bound 1649, pricing not proved, 3210 s); CG-TS 944 (108 s)
+#   relaxation bound (case_large_bound.py): 1074.05 -> CG-TS within 12.1%, MILP within 15.5%

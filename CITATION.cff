@@ -11,5 +11,5 @@ authors:
   - family-names: Smith
     given-names: Alice E.
 year: 2026
-version: "1.2"
+version: "1.4"
 license: MIT

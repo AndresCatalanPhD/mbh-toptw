@@ -16,6 +16,7 @@
    "score": 15,
    "tw_open": 596,
    "tw_close": 1157,
+   "sunset": 1229,
    "tau_min": {
     "P-3ACH Orion": 72.1,
     "C-295 Persuader": 104.4,
@@ -34,6 +35,7 @@
    "score": 15,
    "tw_open": 609,
    "tw_close": 1169,
+   "sunset": 1241,
    "tau_min": {
     "P-3ACH Orion": 72.1,
     "C-295 Persuader": 104.4,
@@ -52,6 +54,7 @@
    "score": 15,
    "tw_open": 603,
    "tw_close": 1150,
+   "sunset": 1222,
    "tau_min": {
     "P-3ACH Orion": 72.1,
     "C-295 Persuader": 104.4,
@@ -70,6 +73,7 @@
    "score": 15,
    "tw_open": 615,
    "tw_close": 1162,
+   "sunset": 1234,
    "tau_min": {
     "P-3ACH Orion": 72.1,
     "C-295 Persuader": 104.4,
@@ -88,6 +92,7 @@
    "score": 20,
    "tw_open": 486,
    "tw_close": 1011,
+   "sunset": 1116,
    "tau_min": {
     "P-3ACH Orion": 104.3,
     "C-295 Persuader": 150.9,
@@ -106,6 +111,7 @@
    "score": 20,
    "tw_open": 496,
    "tw_close": 1019,
+   "sunset": 1123,
    "tau_min": {
     "P-3ACH Orion": 104.3,
     "C-295 Persuader": 150.9,
@@ -124,6 +130,7 @@
    "score": 20,
    "tw_open": 499,
    "tw_close": 995,
+   "sunset": 1094,
    "tau_min": {
     "P-3ACH Orion": 99.4,
     "C-295 Persuader": 143.8,
@@ -142,6 +149,7 @@
    "score": 20,
    "tw_open": 508,
    "tw_close": 1002,
+   "sunset": 1102,
    "tau_min": {
     "P-3ACH Orion": 99.4,
     "C-295 Persuader": 143.8,
@@ -160,6 +168,7 @@
    "score": 16,
    "tw_open": 548,
    "tw_close": 994,
+   "sunset": 994,
    "tau_min": {
     "P-3ACH Orion": 0.0,
     "C-295 Persuader": 0.0,
@@ -178,6 +187,7 @@
    "score": 20,
    "tw_open": 551,
    "tw_close": 911,
+   "sunset": 961,
    "tau_min": {
     "P-3ACH Orion": 50.1,
     "C-295 Persuader": 72.4,
@@ -196,6 +206,7 @@
    "score": 16,
    "tw_open": 575,
    "tw_close": 900,
+   "sunset": 950,
    "tau_min": {
     "P-3ACH Orion": 50.1,
     "C-295 Persuader": 72.4,
@@ -214,6 +225,7 @@
    "score": 12,
    "tw_open": 459,
    "tw_close": 1076,
+   "sunset": 1076,
    "tau_min": {
     "P-3ACH Orion": 0.0,
     "C-295 Persuader": 0.0,
@@ -232,6 +244,7 @@
    "score": 12,
    "tw_open": 459,
    "tw_close": 1075,
+   "sunset": 1076,
    "tau_min": {
     "P-3ACH Orion": 0.0,
     "C-295 Persuader": 0.0,
@@ -250,6 +263,7 @@
    "score": 12,
    "tw_open": 443,
    "tw_close": 1084,
+   "sunset": 1084,
    "tau_min": {
     "P-3ACH Orion": 0.0,
     "C-295 Persuader": 0.0,

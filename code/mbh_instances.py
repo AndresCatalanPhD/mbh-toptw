@@ -155,42 +155,71 @@ def _aeqd(lat, lon, lat0, lon0, R=6371.0088):
     x = R * k * np.cos(lat) * np.sin(lon - lon0); y = R * k * (np.cos(lat0) * np.sin(lat) - np.sin(lat0) * np.cos(lat) * np.cos(lon - lon0))
     return x, y
 
-def build_real_instance(doy=172, utc_offset_h=-4.0, pmin_small=0.8, pmin_large=0.6, importance=None, fleet=None, name='real_chile'):
+def build_real_instance(doy=172, utc_offset_h=-4.0, pmin_small=0.8, pmin_large=0.6, importance=None, fleet=None, name='real_chile',
+                        sectors=None, bases=None):
     """Builds the Section-6.4 instance. doy: planning day (172 = 21 June). importance: optional dict sector->1..5 overrides.
     fleet: optional list of (class, base) overrides. Returns Instance with .meta describing every input."""
-    secs = [list(t) for t in REAL_SECTORS]
+    secs = [list(t) for t in (sectors or REAL_SECTORS)]
+    BASES = bases or REAL_BASES
     if importance:
         for t in secs:
             if t[0] in importance: t[5] = importance[t[0]]
     fleet = fleet or REAL_FLEET
-    V, D = len(secs), len(REAL_BASES)
+    V, D = len(secs), len(BASES)
     names = [t[0] for t in secs]; A = np.array([t[2] for t in secs], float)
-    lat = [t[3] for t in secs] + [b[1][0] for b in REAL_BASES]; lon = [t[4] for t in secs] + [b[1][1] for b in REAL_BASES]
+    lat = [t[3] for t in secs] + [b[1][0] for b in BASES]; lon = [t[4] for t in secs] + [b[1][1] for b in BASES]
     x, y = _aeqd(lat, lon, float(np.mean(lat)), float(np.mean(lon)))
     P = np.where(A <= PMIN_AREA_KM2, pmin_small, pmin_large)
     I = np.array([t[5] for t in secs], float); score = np.round(25.0 * (I / 5.0) * P)
     size_eff = A * (-np.log(1 - P)) / 200.0
-    bnames = [b[0] for b in REAL_BASES]
+    bnames = [b[0] for b in BASES]
     air = []
     for cls, base in fleet:
         c = REAL_CLASSES[cls]; air.append(Aircraft(min(c['T'], CREW_LIMIT_MIN), c['v'], c['rho'], bnames.index(base)))
-    # time windows: start of pass in [sunrise, sunset - shortest pass among classes], local clock utc_offset_h
-    o = np.zeros(V); cl = np.zeros(V); tau_min = np.zeros(V)
+    # daylight: a pass starts after sunrise and ENDS before sunset (aircraft-dependent latest start = sunset - tau_i^r,
+    # computed by Instance.build from e = sunset); c = sunset - shortest pass among classes is the sector-level closing
+    o = np.zeros(V); cl = np.zeros(V); tau_min = np.zeros(V); sunset = np.zeros(V)
     for k in range(V):
         sr, ss = sun_times_utc(lat[k], lon[k], doy); sr += utc_offset_h * 60; ss += utc_offset_h * 60
         taus = [A[k] * (-math.log(1 - P[k])) * 60 / (2 * REAL_CLASSES[c]['rho'] * REAL_CLASSES[c]['v']) for c in REAL_CLASSES]
-        tau_min[k] = min(taus); o[k] = round(sr); cl[k] = round(ss - min(taus))
-    inst = Instance(name, V, D, len(air), air, x[:V].round(2), y[:V].round(2), size_eff.round(4), score, o, cl, x[V:].round(2), y[V:].round(2)).build()
+        tau_min[k] = min(taus); o[k] = round(sr); cl[k] = round(ss - min(taus)); sunset[k] = round(ss)
+    inst = Instance(name, V, D, len(air), air, x[:V].round(2), y[:V].round(2), size_eff.round(4), score, o, cl, x[V:].round(2), y[V:].round(2),
+                    e=sunset).build()
     inst.meta = dict(
         planning_day_of_year=doy, clock=f'UTC{utc_offset_h:+.0f}', crew_limit_min=CREW_LIMIT_MIN, pmin_rule=f'{pmin_small} if area<={PMIN_AREA_KM2:.0f} km2 else {pmin_large}',
         areas=[dict(id=k + 1, sector=names[k], mpa=secs[k][1], lat=float(lat[k]), lon=float(lon[k]), area_km2=round(float(A[k])), importance=int(I[k]), pmin=float(P[k]),
-                    score=int(score[k]), tw_open=int(o[k]), tw_close=int(cl[k]),
+                    score=int(score[k]), tw_open=int(o[k]), tw_close=int(cl[k]), sunset=int(sunset[k]),
                     tau_min={cls: round(float(A[k] * (-math.log(1 - P[k])) * 60 / (2 * REAL_CLASSES[cls]['rho'] * REAL_CLASSES[cls]['v'])), 1) for cls in REAL_CLASSES}) for k in range(V)],
-        bases=[dict(id=V + k + 1, name=b[0], lat=b[1][0], lon=b[1][1]) for k, b in enumerate(REAL_BASES)],
+        bases=[dict(id=V + k + 1, name=b[0], lat=b[1][0], lon=b[1][1]) for k, b in enumerate(BASES)],
         aircraft=[dict(idx=r, cls=cls, base=base, endurance_min=REAL_CLASSES[cls]['T'], route_limit_min=min(REAL_CLASSES[cls]['T'], CREW_LIMIT_MIN),
                        speed_kmh=REAL_CLASSES[cls]['v'], rho_km=REAL_CLASSES[cls]['rho']) for r, (cls, base) in enumerate(fleet)],
         projection='azimuthal equidistant, centre = mean of all points', koopman='tau = -A ln(1-Pmin)/(2 rho v)')
     return inst
+
+# -------------------------------------------------------------------------------------------------
+#  Extended case study: every marine protected area of Chile in the WDPA (October 2026 release) that is a marine park,
+#  multiple-use marine area, marine reserve, marine national reserve or marine nature sanctuary (biosphere reserves,
+#  Ramsar sites and terrestrial or wetland sanctuaries excluded; sites nested in a larger MPA merged into it).
+#  Parks larger than 40,000 km2 are cut by a grid of equal-area cells (Lambert azimuthal equal-area projection,
+#  cell area = park area / round(park area / 40,000)); cells below 35% of a full cell are merged into the nearest cell.
+#  Reference point of a sector = centroid of its part of the park; of a small MPA = centroid of the MPA.
+#  Importance: 5 for marine parks and for the oceanic multiple-use areas of Rapa Nui and Juan Fernandez, 4 for other
+#  multiple-use areas and the Kawesqar national reserve, 3 for marine reserves and nature sanctuaries.
+#  The fleet and bases are illustrative (operational allocations are reserved): nine aircraft of the three public classes.
+# -------------------------------------------------------------------------------------------------
+LARGE_SECTORS_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'real_chile_large_sectors.json')
+LARGE_BASES = REAL_BASES[:3] + [('Puerto Montt (El Tepual)', (-41.4389, -73.0940)), REAL_BASES[3],
+                                ('Puerto Williams', (-54.9311, -67.6263)), REAL_BASES[4]]
+LARGE_FLEET = [('P-3ACH Orion', 'Concon (Torquemada)'), ('P-3ACH Orion', 'Concon (Torquemada)'), ('P-3ACH Orion', 'Mataveri (Rapa Nui)'),
+               ('C-295 Persuader', 'Iquique'), ('C-295 Persuader', 'Puerto Montt (El Tepual)'), ('C-295 Persuader', 'Punta Arenas'),
+               ('AS365 Dauphin', 'Puerto Montt (El Tepual)'), ('AS365 Dauphin', 'Punta Arenas'), ('AS365 Dauphin', 'Puerto Williams')]
+
+def build_large_real_instance(doy=172, fleet=None, name='real_chile_large', **kw):
+    """Extended case study: 69 surveillance nodes (46 sectors of the five largest parks and 23 smaller MPAs),
+    seven bases and nine aircraft. Same rules as build_real_instance (Pmin, score, daylight windows, crew duty)."""
+    rows = json.load(open(LARGE_SECTORS_FILE, encoding='utf-8'))
+    secs = [(r['sector'], r['mpa'], float(r['area_km2']), r['lat'], r['lon'], int(r['importance'])) for r in rows]
+    return build_real_instance(doy=doy, fleet=fleet or LARGE_FLEET, name=name, sectors=secs, bases=LARGE_BASES, **kw)
 
 def real_instance_tables(inst, out_dir):
     """LaTeX tables for Section 6.4: areas (T6a) and fleet/bases (T6b)."""

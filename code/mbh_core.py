@@ -43,7 +43,9 @@ class Instance:
     air: List[Aircraft]
     ax: np.ndarray; ay: np.ndarray; size: np.ndarray; score: np.ndarray; o: np.ndarray; c: np.ndarray
     bx: np.ndarray; by: np.ndarray
+    e: Optional[np.ndarray] = None   # latest END of the visit at each area (e.g. sunset); None = no such limit
     # derived
+    cr: List[np.ndarray] = field(default_factory=list)   # cr[r][i] latest START at area i for aircraft r = min(c_i, e_i - tau_i^r)
     tt: List[np.ndarray] = field(default_factory=list)   # tt[r][i,j] minutes over all nodes (V+D)
     tau: List[np.ndarray] = field(default_factory=list)  # tau[r][i] minutes, i in 0..V+D-1 (0 at bases)
 
@@ -59,6 +61,7 @@ class Instance:
             self.tt.append(dist * TIME_SCALE / a.v)
             t = np.zeros(self.N); t[:self.V] = self.size * SIZE_SCALE * TIME_SCALE / (a.w * a.v)
             self.tau.append(t)
+        self.cr = [self.c.astype(float).copy() if self.e is None else np.minimum(self.c, self.e - t[:self.V]) for t in self.tau]
         return self
 
 def read_instance(path: str, name: Optional[str] = None) -> Instance:
@@ -72,8 +75,10 @@ def read_instance(path: str, name: Optional[str] = None) -> Instance:
         start = (nb - V - 1) if nb > 0 else -1
         air.append(Aircraft(T, v, w, start))
     A = np.array([[float(x) for x in ln[:7]] for ln in lines[1+R:1+R+V]])
+    E8 = [ln[7] for ln in lines[1+R:1+R+V] if len(ln) >= 8]
+    e = np.array([float(x) for x in E8]) if len(E8) == V else None
     B = np.array([[float(x) for x in ln[:3]] for ln in lines[1+R+V:1+R+V+D]])
-    inst = Instance(name or os.path.basename(path), V, D, R, air, A[:, 1], A[:, 2], A[:, 3], A[:, 4], A[:, 5], A[:, 6], B[:, 1], B[:, 2])
+    inst = Instance(name or os.path.basename(path), V, D, R, air, A[:, 1], A[:, 2], A[:, 3], A[:, 4], A[:, 5], A[:, 6], B[:, 1], B[:, 2], e=e)
     return inst.build()
 
 def write_instance(inst: Instance, path: str):
@@ -82,7 +87,8 @@ def write_instance(inst: Instance, path: str):
         for a in inst.air:
             f.write(f"{a.T:g} {a.v:g} {a.w:g} {inst.V+1+a.start if a.start >= 0 else 0}\n")
         for i in range(inst.V):
-            f.write(f"{i+1} {inst.ax[i]:.3f} {inst.ay[i]:.3f} {inst.size[i]:g} {inst.score[i]:g} {inst.o[i]:g} {inst.c[i]:g}\n")
+            extra = f" {inst.e[i]:g}" if inst.e is not None else ""
+            f.write(f"{i+1} {inst.ax[i]:.3f} {inst.ay[i]:.3f} {inst.size[i]:g} {inst.score[i]:g} {inst.o[i]:g} {inst.c[i]:g}{extra}\n")
         for k in range(inst.D):
             f.write(f"{inst.V+1+k} {inst.bx[k]:.3f} {inst.by[k]:.3f} 0 1 0 1000\n")
 
@@ -105,7 +111,9 @@ def schedule(inst: Instance, r: int, route: List[int], start_base: int, end_base
     for k in nodes[1:]:
         cum += tau[prev] + tt[prev, k]
         if k < inst.V:
-            g = inst.c[k] - cum
+            g = inst.cr[r][k] - cum
+            if inst.cr[r][k] < inst.o[k] - 1e-9:      # window closes before it opens for this aircraft (pass cannot end in time)
+                return False, INF, -1.0, cum
             if g < H - 1e-9:        # some earlier window forces arrival after c_k
                 return False, INF, -1.0, cum
             dmax = min(dmax, g)
@@ -318,13 +326,13 @@ class TabuPricer:
         cum = np.zeros(L); g = np.full(L, INF); oc = np.full(L, -INF)   # oc_k = o_k - cum_k (areas), -inf at bases
         for k in range(1, L):
             cum[k] = cum[k-1] + tau[nodes[k-1]] + tt[nodes[k-1], nodes[k]]
-            if nodes[k] < V: g[k] = inst.c[nodes[k]] - cum[k]; oc[k] = inst.o[nodes[k]] - cum[k]
+            if nodes[k] < V: g[k] = inst.cr[self.r][nodes[k]] - cum[k]; oc[k] = inst.o[nodes[k]] - cum[k]
         oc[0] = 0.0  # base: o=0, cum=0  (encodes d >= 0)
         # prefix max of oc (H_p = max_{m<=p}), prefix min of g, suffix min of g, suffix max of oc
         Hp = np.maximum.accumulate(oc); Gp = np.minimum.accumulate(g)
         Gs = np.minimum.accumulate(g[::-1])[::-1]; Os = np.maximum.accumulate(oc[::-1])[::-1]
         out = []
-        o_c, c_c, tau_c = inst.o[cand], inst.c[cand], tau[cand]
+        o_c, c_c, tau_c = inst.o[cand], inst.cr[self.r][cand], tau[cand]
         t_near = tt[np.ix_(cand, range(V, V + inst.D))].min(axis=1)   # time to the nearest base from each candidate
         for p in range(L-1):                       # insert between nodes[p] and nodes[p+1]
             i, j = nodes[p], nodes[p+1]
@@ -334,7 +342,7 @@ class TabuPricer:
             delta = tt[i, cand] + tau_c + t_out - tt[i, j]
             g_a = c_c - cum_a; oc_a = o_c - cum_a
             Hpp = Hp[p]
-            feas = (g_a >= Hpp - 1e-9)                          # window of a reachable given earlier waits
+            feas = (g_a >= Hpp - 1e-9) & (c_c >= o_c - 1e-9)    # window of a reachable given earlier waits; own window non-empty
             Gsuf = Gs[p+1] - delta                              # suffix slack after shift
             feas &= (Gsuf >= np.maximum(Hpp, oc_a) - 1e-9)
             dmax = np.minimum(np.minimum(Gp[p], g_a), Gsuf)
@@ -475,7 +483,8 @@ class GurobiPricer:
         starts = [a.start] if a.start >= 0 else list(range(D))
         self.starts = starts
         S = [V + s for s in starts]; E = [V + e for e in range(D)]
-        A = list(range(V))
+        cr = inst.cr[r]
+        A = [i for i in range(V) if cr[i] >= inst.o[i] - 1e-9]     # areas whose window admits a visit by this aircraft
         # arcs: S->A, A->A, A->E
         arcs = [(i, j) for i in S for j in A] + [(i, j) for i in A for j in A if i != j] + [(i, j) for i in A for j in E]
         self.x = m.addVars(arcs, vtype=GRB.BINARY, name='x')
@@ -494,13 +503,13 @@ class GurobiPricer:
         # endurance as a knapsack on travel + service time (valid: waiting >= 0); tightens the LP relaxation (paper eq. 7)
         m.addConstr(gp.quicksum(float(tt[i, j] + tau[i]) * self.x[i, j] for (i, j) in arcs) <= float(a.T))
         # time propagation with tight big-M; service time at bases is 0
-        o = np.concatenate([inst.o, np.zeros(D)]); c = np.concatenate([inst.c, np.full(D, c_max)])
+        o = np.concatenate([inst.o, np.zeros(D)]); c = np.concatenate([cr, np.full(D, c_max)])
         for (i, j) in arcs:
             M = float(max(0.0, c[i] + tau[i] + tt[i, j] - o[j]) + 1.0)
             tj = self.e[j - V] if j >= V else self.s[j]
             m.addConstr(self.s[i] + float(tau[i] + tt[i, j]) - tj <= M * (1 - self.x[i, j]))
         for i in A:
-            m.addConstr(self.s[i] >= float(inst.o[i])); m.addConstr(self.s[i] <= float(inst.c[i]))
+            m.addConstr(self.s[i] >= float(inst.o[i])); m.addConstr(self.s[i] <= float(cr[i]))
         for e in E:
             for st in S:
                 m.addConstr(self.e[e - V] <= float(a.T) + self.s[st])
@@ -687,36 +696,38 @@ def solve_milp(inst: Instance, time_limit=3600.0, env=None, threads=0, verbose=F
     if threads: m.Params.Threads = threads
     A = list(range(V)); E = [V + e for e in range(D)]
     c_max = float(inst.c.max())        # no useful departure after the last window closes; also keeps the big-M small
-    o = np.concatenate([inst.o, np.zeros(D)]); c = np.concatenate([inst.c, np.full(D, c_max)])
+    o = np.concatenate([inst.o, np.zeros(D)])
     x = {}; s = {}; inc = {h: [] for h in A}
     t_build = time.time()
     for r in range(R):
         a = inst.air[r]; S = [V + a.start] if a.start >= 0 else [V + d for d in range(D)]
         tt, tau = inst.tt[r], inst.tau[r]
-        arcs = [(i, j) for i in S for j in A] + [(i, j) for i in A for j in A if i != j] + [(i, j) for i in A for j in E]
+        cr = inst.cr[r]; c = np.concatenate([cr, np.full(D, c_max)])
+        Ar = [i for i in A if cr[i] >= inst.o[i] - 1e-9]       # areas whose window admits a visit by this aircraft
+        arcs = [(i, j) for i in S for j in Ar] + [(i, j) for i in Ar for j in Ar if i != j] + [(i, j) for i in Ar for j in E]
         xr = m.addVars(arcs, vtype=GRB.BINARY, name=f'x{r}')
         # sr[i]: service start at area i; sr[V+d]: departure time from base d; er[d]: arrival time at base d (separate
         # variable, so that an aircraft may return to its departure base)
         sr = m.addVars(range(V + D), lb=0.0, ub=[GRB.INFINITY] * V + [c_max] * D, name=f's{r}')
         er = m.addVars(range(D), lb=0.0, name=f'e{r}')
         x[r], s[r] = xr, sr
-        m.addConstr(gp.quicksum(xr[i, j] for i in S for j in A) <= 1)
-        m.addConstr(gp.quicksum(xr[i, j] for i in A for j in E) <= 1)
-        for h in A:
-            ins = [xr[i, h] for i in S + A if i != h]; inc[h].extend(ins)
-            m.addConstr(gp.quicksum(ins) == gp.quicksum(xr[h, j] for j in A + E if j != h))
+        m.addConstr(gp.quicksum(xr[i, j] for i in S for j in Ar) <= 1)
+        m.addConstr(gp.quicksum(xr[i, j] for i in Ar for j in E) <= 1)
+        for h in Ar:
+            ins = [xr[i, h] for i in S + Ar if i != h]; inc[h].extend(ins)
+            m.addConstr(gp.quicksum(ins) == gp.quicksum(xr[h, j] for j in Ar + E if j != h))
         m.addConstr(gp.quicksum(float(tt[i, j] + tau[i]) * xr[i, j] for (i, j) in arcs) <= float(a.T))   # paper eq. (7)
         for (i, j) in arcs:
             M = float(max(0.0, c[i] + tau[i] + tt[i, j] - o[j]) + 1.0)
             tj = er[j - V] if j >= V else sr[j]
             m.addConstr(sr[i] + float(tau[i] + tt[i, j]) - tj <= M * (1 - xr[i, j]))
-        for i in A:
-            m.addConstr(sr[i] >= float(inst.o[i])); m.addConstr(sr[i] <= float(inst.c[i]))
+        for i in Ar:
+            m.addConstr(sr[i] >= float(inst.o[i])); m.addConstr(sr[i] <= float(cr[i]))
         for e in E:
             for st in S:
                 m.addConstr(er[e - V] <= float(a.T) + sr[st])
     for h in A:
-        m.addConstr(gp.quicksum(inc[h]) <= 1)
+        if inc[h]: m.addConstr(gp.quicksum(inc[h]) <= 1)
     m.setObjective(gp.quicksum(float(inst.score[j]) * x[r][i, j] for r in range(R) for (i, j) in x[r].keys() if j < V), GRB.MAXIMIZE)
     t_build = time.time() - t_build
     m.optimize()

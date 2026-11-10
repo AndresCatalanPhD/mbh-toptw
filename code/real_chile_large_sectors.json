@@ -1,0 +1,692 @@
+[
+ {
+  "sector": "Rapa Nui 1",
+  "mpa": "Rapa Nui",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786064,
+  "area_km2": 19089.0,
+  "lat": -23.67,
+  "lon": -104.528,
+  "importance": 5
+ },
+ {
+  "sector": "Rapa Nui 2",
+  "mpa": "Rapa Nui",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786064,
+  "area_km2": 17797.0,
+  "lat": -23.694,
+  "lon": -106.293,
+  "importance": 5
+ },
+ {
+  "sector": "Rapa Nui 3",
+  "mpa": "Rapa Nui",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786064,
+  "area_km2": 20682.0,
+  "lat": -24.535,
+  "lon": -104.355,
+  "importance": 5
+ },
+ {
+  "sector": "Rapa Nui 4",
+  "mpa": "Rapa Nui",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786064,
+  "area_km2": 19737.0,
+  "lat": -24.777,
+  "lon": -102.702,
+  "importance": 5
+ },
+ {
+  "sector": "Rapa Nui 5",
+  "mpa": "Rapa Nui",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786064,
+  "area_km2": 35489.0,
+  "lat": -24.964,
+  "lon": -106.519,
+  "importance": 5
+ },
+ {
+  "sector": "Rapa Nui 6",
+  "mpa": "Rapa Nui",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786064,
+  "area_km2": 45401.0,
+  "lat": -25.0,
+  "lon": -110.42,
+  "importance": 5
+ },
+ {
+  "sector": "Rapa Nui 7",
+  "mpa": "Rapa Nui",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786064,
+  "area_km2": 47743.0,
+  "lat": -25.019,
+  "lon": -108.413,
+  "importance": 5
+ },
+ {
+  "sector": "Rapa Nui 8",
+  "mpa": "Rapa Nui",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786064,
+  "area_km2": 15016.0,
+  "lat": -25.273,
+  "lon": -111.956,
+  "importance": 5
+ },
+ {
+  "sector": "Rapa Nui 9",
+  "mpa": "Rapa Nui",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786064,
+  "area_km2": 32266.0,
+  "lat": -26.788,
+  "lon": -112.303,
+  "importance": 5
+ },
+ {
+  "sector": "Rapa Nui 10",
+  "mpa": "Rapa Nui",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786064,
+  "area_km2": 41300.0,
+  "lat": -26.817,
+  "lon": -110.477,
+  "importance": 5
+ },
+ {
+  "sector": "Rapa Nui 11",
+  "mpa": "Rapa Nui",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786064,
+  "area_km2": 41141.0,
+  "lat": -26.846,
+  "lon": -108.425,
+  "importance": 5
+ },
+ {
+  "sector": "Rapa Nui 12",
+  "mpa": "Rapa Nui",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786064,
+  "area_km2": 38264.0,
+  "lat": -26.864,
+  "lon": -106.453,
+  "importance": 5
+ },
+ {
+  "sector": "Rapa Nui 13",
+  "mpa": "Rapa Nui",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786064,
+  "area_km2": 26032.0,
+  "lat": -28.468,
+  "lon": -112.224,
+  "importance": 5
+ },
+ {
+  "sector": "Rapa Nui 14",
+  "mpa": "Rapa Nui",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786064,
+  "area_km2": 41300.0,
+  "lat": -28.644,
+  "lon": -110.528,
+  "importance": 5
+ },
+ {
+  "sector": "Rapa Nui 15",
+  "mpa": "Rapa Nui",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786064,
+  "area_km2": 55757.0,
+  "lat": -28.673,
+  "lon": -106.5,
+  "importance": 5
+ },
+ {
+  "sector": "Rapa Nui 16",
+  "mpa": "Rapa Nui",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786064,
+  "area_km2": 41300.0,
+  "lat": -28.674,
+  "lon": -108.445,
+  "importance": 5
+ },
+ {
+  "sector": "Rapa Nui 17",
+  "mpa": "Rapa Nui",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786064,
+  "area_km2": 17689.0,
+  "lat": -29.968,
+  "lon": -110.445,
+  "importance": 5
+ },
+ {
+  "sector": "Rapa Nui 18",
+  "mpa": "Rapa Nui",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786064,
+  "area_km2": 22201.0,
+  "lat": -29.999,
+  "lon": -108.573,
+  "importance": 5
+ },
+ {
+  "sector": "Juan Fernandez NP 1",
+  "mpa": "Juan Fernandez NP",
+  "designation": "National Park",
+  "wdpa_id": 555786068,
+  "area_km2": 19820.0,
+  "lat": -31.412,
+  "lon": -82.529,
+  "importance": 5
+ },
+ {
+  "sector": "Juan Fernandez NP 2",
+  "mpa": "Juan Fernandez NP",
+  "designation": "National Park",
+  "wdpa_id": 555786068,
+  "area_km2": 49669.0,
+  "lat": -32.75,
+  "lon": -82.442,
+  "importance": 5
+ },
+ {
+  "sector": "Juan Fernandez NP 3",
+  "mpa": "Juan Fernandez NP",
+  "designation": "National Park",
+  "wdpa_id": 555786068,
+  "area_km2": 20674.0,
+  "lat": -32.818,
+  "lon": -84.019,
+  "importance": 5
+ },
+ {
+  "sector": "Juan Fernandez NP 4",
+  "mpa": "Juan Fernandez NP",
+  "designation": "National Park",
+  "wdpa_id": 555786068,
+  "area_km2": 24069.0,
+  "lat": -34.412,
+  "lon": -84.103,
+  "importance": 5
+ },
+ {
+  "sector": "Juan Fernandez NP 5",
+  "mpa": "Juan Fernandez NP",
+  "designation": "National Park",
+  "wdpa_id": 555786068,
+  "area_km2": 37866.0,
+  "lat": -34.5,
+  "lon": -82.465,
+  "importance": 5
+ },
+ {
+  "sector": "Juan Fernandez NP 6",
+  "mpa": "Juan Fernandez NP",
+  "designation": "National Park",
+  "wdpa_id": 555786068,
+  "area_km2": 31511.0,
+  "lat": -34.642,
+  "lon": -80.375,
+  "importance": 5
+ },
+ {
+  "sector": "Juan Fernandez NP 7",
+  "mpa": "Juan Fernandez NP",
+  "designation": "National Park",
+  "wdpa_id": 555786068,
+  "area_km2": 13506.0,
+  "lat": -34.671,
+  "lon": -78.808,
+  "importance": 5
+ },
+ {
+  "sector": "Juan Fernandez NP 8",
+  "mpa": "Juan Fernandez NP",
+  "designation": "National Park",
+  "wdpa_id": 555786068,
+  "area_km2": 25621.0,
+  "lat": -35.972,
+  "lon": -82.442,
+  "importance": 5
+ },
+ {
+  "sector": "Juan Fernandez NP 9",
+  "mpa": "Juan Fernandez NP",
+  "designation": "National Park",
+  "wdpa_id": 555786068,
+  "area_km2": 27161.0,
+  "lat": -36.004,
+  "lon": -80.321,
+  "importance": 5
+ },
+ {
+  "sector": "Juan Fernandez NP 10",
+  "mpa": "Juan Fernandez NP",
+  "designation": "National Park",
+  "wdpa_id": 555786068,
+  "area_km2": 15166.0,
+  "lat": -36.006,
+  "lon": -78.64,
+  "importance": 5
+ },
+ {
+  "sector": "Diego Ramirez-Paso Drake 1",
+  "mpa": "Diego Ramirez-Paso Drake",
+  "designation": "National Park",
+  "wdpa_id": 555786069,
+  "area_km2": 45228.0,
+  "lat": -57.456,
+  "lon": -70.867,
+  "importance": 5
+ },
+ {
+  "sector": "Diego Ramirez-Paso Drake 2",
+  "mpa": "Diego Ramirez-Paso Drake",
+  "designation": "National Park",
+  "wdpa_id": 555786069,
+  "area_km2": 33104.0,
+  "lat": -57.462,
+  "lon": -73.268,
+  "importance": 5
+ },
+ {
+  "sector": "Diego Ramirez-Paso Drake 3",
+  "mpa": "Diego Ramirez-Paso Drake",
+  "designation": "National Park",
+  "wdpa_id": 555786069,
+  "area_km2": 19763.0,
+  "lat": -57.524,
+  "lon": -68.427,
+  "importance": 5
+ },
+ {
+  "sector": "Diego Ramirez-Paso Drake 4",
+  "mpa": "Diego Ramirez-Paso Drake",
+  "designation": "National Park",
+  "wdpa_id": 555786069,
+  "area_km2": 27493.0,
+  "lat": -58.974,
+  "lon": -70.722,
+  "importance": 5
+ },
+ {
+  "sector": "Diego Ramirez-Paso Drake 5",
+  "mpa": "Diego Ramirez-Paso Drake",
+  "designation": "National Park",
+  "wdpa_id": 555786069,
+  "area_km2": 17637.0,
+  "lat": -59.047,
+  "lon": -68.32,
+  "importance": 5
+ },
+ {
+  "sector": "Motu Motiro Hiva 1",
+  "mpa": "Motu Motiro Hiva",
+  "designation": "National Park",
+  "wdpa_id": 555790084,
+  "area_km2": 24876.0,
+  "lat": -25.532,
+  "lon": -105.379,
+  "importance": 5
+ },
+ {
+  "sector": "Motu Motiro Hiva 2",
+  "mpa": "Motu Motiro Hiva",
+  "designation": "National Park",
+  "wdpa_id": 555790084,
+  "area_km2": 38606.0,
+  "lat": -25.651,
+  "lon": -103.953,
+  "importance": 5
+ },
+ {
+  "sector": "Motu Motiro Hiva 3",
+  "mpa": "Motu Motiro Hiva",
+  "designation": "National Park",
+  "wdpa_id": 555790084,
+  "area_km2": 17654.0,
+  "lat": -27.04,
+  "lon": -102.476,
+  "importance": 5
+ },
+ {
+  "sector": "Motu Motiro Hiva 4",
+  "mpa": "Motu Motiro Hiva",
+  "designation": "National Park",
+  "wdpa_id": 555790084,
+  "area_km2": 37575.0,
+  "lat": -27.151,
+  "lon": -103.936,
+  "importance": 5
+ },
+ {
+  "sector": "Motu Motiro Hiva 5",
+  "mpa": "Motu Motiro Hiva",
+  "designation": "National Park",
+  "wdpa_id": 555790084,
+  "area_km2": 31589.0,
+  "lat": -28.475,
+  "lon": -104.044,
+  "importance": 5
+ },
+ {
+  "sector": "Nazca-Desventuradas 1",
+  "mpa": "Nazca-Desventuradas",
+  "designation": "National Park",
+  "wdpa_id": 555790085,
+  "area_km2": 28578.0,
+  "lat": -23.749,
+  "lon": -80.877,
+  "importance": 5
+ },
+ {
+  "sector": "Nazca-Desventuradas 2",
+  "mpa": "Nazca-Desventuradas",
+  "designation": "National Park",
+  "wdpa_id": 555790085,
+  "area_km2": 34756.0,
+  "lat": -23.768,
+  "lon": -79.088,
+  "importance": 5
+ },
+ {
+  "sector": "Nazca-Desventuradas 3",
+  "mpa": "Nazca-Desventuradas",
+  "designation": "National Park",
+  "wdpa_id": 555790085,
+  "area_km2": 37564.0,
+  "lat": -25.29,
+  "lon": -80.941,
+  "importance": 5
+ },
+ {
+  "sector": "Nazca-Desventuradas 4",
+  "mpa": "Nazca-Desventuradas",
+  "designation": "National Park",
+  "wdpa_id": 555790085,
+  "area_km2": 37564.0,
+  "lat": -25.29,
+  "lon": -79.014,
+  "importance": 5
+ },
+ {
+  "sector": "Nazca-Desventuradas 5",
+  "mpa": "Nazca-Desventuradas",
+  "designation": "National Park",
+  "wdpa_id": 555790085,
+  "area_km2": 39192.0,
+  "lat": -25.322,
+  "lon": -82.722,
+  "importance": 5
+ },
+ {
+  "sector": "Nazca-Desventuradas 6",
+  "mpa": "Nazca-Desventuradas",
+  "designation": "National Park",
+  "wdpa_id": 555790085,
+  "area_km2": 42658.0,
+  "lat": -25.327,
+  "lon": -77.243,
+  "importance": 5
+ },
+ {
+  "sector": "Nazca-Desventuradas 7",
+  "mpa": "Nazca-Desventuradas",
+  "designation": "National Park",
+  "wdpa_id": 555790085,
+  "area_km2": 36172.0,
+  "lat": -26.725,
+  "lon": -81.213,
+  "importance": 5
+ },
+ {
+  "sector": "Nazca-Desventuradas 8",
+  "mpa": "Nazca-Desventuradas",
+  "designation": "National Park",
+  "wdpa_id": 555790085,
+  "area_km2": 44031.0,
+  "lat": -26.969,
+  "lon": -82.793,
+  "importance": 5
+ },
+ {
+  "sector": "Bahía Moreno - La Rinconada",
+  "mpa": "Bahía Moreno - La Rinconada",
+  "designation": "Marine Reserve",
+  "wdpa_id": 317322,
+  "area_km2": 2.0,
+  "lat": -23.479,
+  "lon": -70.499,
+  "importance": 3
+ },
+ {
+  "sector": "Estero de Quitralco",
+  "mpa": "Estero de Quitralco",
+  "designation": "Nature Sanctuary",
+  "wdpa_id": 555543769,
+  "area_km2": 163.0,
+  "lat": -45.7,
+  "lon": -73.36,
+  "importance": 3
+ },
+ {
+  "sector": "Pullinque",
+  "mpa": "Pullinque",
+  "designation": "Marine Reserve",
+  "wdpa_id": 555543799,
+  "area_km2": 7.0,
+  "lat": -41.836,
+  "lon": -73.95,
+  "importance": 3
+ },
+ {
+  "sector": "Putemún",
+  "mpa": "Putemún",
+  "designation": "Marine Reserve",
+  "wdpa_id": 555543800,
+  "area_km2": 7.0,
+  "lat": -42.454,
+  "lon": -73.736,
+  "importance": 3
+ },
+ {
+  "sector": "Isla Chañaral",
+  "mpa": "Isla Chañaral",
+  "designation": "Marine Reserve",
+  "wdpa_id": 555543801,
+  "area_km2": 19.0,
+  "lat": -29.033,
+  "lon": -71.579,
+  "importance": 3
+ },
+ {
+  "sector": "Islas Choros - Damas",
+  "mpa": "Islas Choros - Damas",
+  "designation": "Marine Reserve",
+  "wdpa_id": 555543802,
+  "area_km2": 31.0,
+  "lat": -29.253,
+  "lon": -71.534,
+  "importance": 3
+ },
+ {
+  "sector": "Kawésqar (RN)",
+  "mpa": "Kawésqar (RN)",
+  "designation": "National Reserve",
+  "wdpa_id": 555643544,
+  "area_km2": 27341.0,
+  "lat": -52.4,
+  "lon": -74.019,
+  "importance": 4
+ },
+ {
+  "sector": "Bahía Lomas",
+  "mpa": "Bahía Lomas",
+  "designation": "Nature Sanctuary",
+  "wdpa_id": 555703898,
+  "area_km2": 617.0,
+  "lat": -52.578,
+  "lon": -69.086,
+  "importance": 3
+ },
+ {
+  "sector": "Piedra del Viento y Topocalma",
+  "mpa": "Piedra del Viento y Topocalma",
+  "designation": "Nature Sanctuary",
+  "wdpa_id": 555745161,
+  "area_km2": 16.0,
+  "lat": -34.12,
+  "lon": -71.998,
+  "importance": 3
+ },
+ {
+  "sector": "Montes submarinos Crusoe y Selkirk",
+  "mpa": "Montes submarinos Crusoe y Selkirk",
+  "designation": "National Park",
+  "wdpa_id": 555786059,
+  "area_km2": 1079.0,
+  "lat": -33.734,
+  "lon": -79.752,
+  "importance": 5
+ },
+ {
+  "sector": "Seno Almirantazgo",
+  "mpa": "Seno Almirantazgo",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786065,
+  "area_km2": 751.0,
+  "lat": -54.403,
+  "lon": -69.479,
+  "importance": 4
+ },
+ {
+  "sector": "Tortel",
+  "mpa": "Tortel",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786066,
+  "area_km2": 6702.0,
+  "lat": -47.371,
+  "lon": -75.019,
+  "importance": 4
+ },
+ {
+  "sector": "Mar de Juan Fernández",
+  "mpa": "Mar de Juan Fernández",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786067,
+  "area_km2": 23960.0,
+  "lat": -33.621,
+  "lon": -78.754,
+  "importance": 5
+ },
+ {
+  "sector": "Tictoc-Golfo Corcovado",
+  "mpa": "Tictoc-Golfo Corcovado",
+  "designation": "National Park",
+  "wdpa_id": 555786070,
+  "area_km2": 1013.0,
+  "lat": -43.584,
+  "lon": -73.258,
+  "importance": 5
+ },
+ {
+  "sector": "La Puntilla – Playa Chinchorro",
+  "mpa": "La Puntilla – Playa Chinchorro",
+  "designation": "Marine Reserve",
+  "wdpa_id": 555786078,
+  "area_km2": 1.0,
+  "lat": -18.465,
+  "lon": -70.313,
+  "importance": 3
+ },
+ {
+  "sector": "Archipiélago de Humboldt",
+  "mpa": "Archipiélago de Humboldt",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786084,
+  "area_km2": 5756.0,
+  "lat": -29.355,
+  "lon": -71.716,
+  "importance": 4
+ },
+ {
+  "sector": "Mar de Pisagua",
+  "mpa": "Mar de Pisagua",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555786091,
+  "area_km2": 735.0,
+  "lat": -19.572,
+  "lon": -70.262,
+  "importance": 4
+ },
+ {
+  "sector": "Francisco Coloane (AM)",
+  "mpa": "Francisco Coloane (AM)",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555790086,
+  "area_km2": 670.0,
+  "lat": -53.649,
+  "lon": -72.271,
+  "importance": 4
+ },
+ {
+  "sector": "Las Cruces",
+  "mpa": "Las Cruces",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555790087,
+  "area_km2": 1.0,
+  "lat": -33.504,
+  "lon": -71.633,
+  "importance": 4
+ },
+ {
+  "sector": "Lafken Mapu Lahual",
+  "mpa": "Lafken Mapu Lahual",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555790091,
+  "area_km2": 40.0,
+  "lat": -40.717,
+  "lon": -73.844,
+  "importance": 4
+ },
+ {
+  "sector": "Fiordo Comau- San Ignacio de Huinay",
+  "mpa": "Fiordo Comau- San Ignacio de Huinay",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555790092,
+  "area_km2": 4.0,
+  "lat": -42.361,
+  "lon": -72.438,
+  "importance": 4
+ },
+ {
+  "sector": "Punta Morro - Desembocadura Río Copiapó - Isla grande de Atacama",
+  "mpa": "Punta Morro - Desembocadura Río Copiapó - Isla grande de Atacama",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555790093,
+  "area_km2": 24.0,
+  "lat": -27.197,
+  "lon": -70.961,
+  "importance": 4
+ },
+ {
+  "sector": "Pitipalena - Añihue",
+  "mpa": "Pitipalena - Añihue",
+  "designation": "Multiple Use Conservation Area",
+  "wdpa_id": 555790094,
+  "area_km2": 244.0,
+  "lat": -43.83,
+  "lon": -73.009,
+  "importance": 4
+ }
+]

@@ -1,0 +1,7 @@
+campaign,instance,method,R,V,D,value,bound,gap,time,status,proved,iterations,n_columns,lp_bound,time_limit,feasible,nodes,n_vars,n_constrs,host,timestamp,model
+real,real_chile,CG-TS,5,14,5,196.0,,,0.8505363464355469,heuristic_stop,False,6,70,201.33333333333334,3600.0,True,,,,colab-2cpu,2026-11-09 21:19:01,2
+real,real_chile,CG,5,14,5,196.0,201.33333333333334,2.649006622516561,0.6950743198394775,converged,True,4,70,201.33333333333334,3600.0,True,,,,colab-2cpu,2026-11-09 21:19:02,2
+real,real_chile,MILP,5,14,5,196.0,196.0,0.0,6.085063934326172,optimal,True,,,,3600.0,True,1582,1334,1466,colab-2cpu,2026-11-09 21:19:03,2
+real,real_chile_large,CG-TS,9,69,7,944.0,,,99.65871238708496,heuristic_stop,False,22,836,964.1551724137929,3600.0,True,,,,colab-2cpu,2026-11-09 21:19:10,2
+real,real_chile_large,CG,9,69,7,944.0,1648.1127232528809,42.72236439405511,3215.2768404483795,unproved,False,23,845,965.914744933613,3600.0,True,,,,colab-2cpu,2026-11-09 21:21:03,2
+real,real_chile_large,MILP,9,69,7,908.0,1263.9999999999977,28.164556962025188,3600.014646053314,time_limit,False,,,,3600.0,True,8369,47943,49218,colab-2cpu,2026-11-09 22:14:42,2
