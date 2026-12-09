@@ -1,5 +1,5 @@
 MBH-TOPTW revision | 2026-11-10 02:38 | colab-2cpu | Gurobi (13, 0, 3)
-enumeracion 8 AMP: {"optimum": 196.0, "n_plans": 8, "by_aircraft": {"4": 4, "5": 4}, "flight_min": 1675.5641917347668, "flight_max": 1749.4909932252776}
+enumeration (eight MPAs): {"optimum": 196.0, "n_plans": 8, "by_aircraft": {"4": 4, "5": 4}, "flight_min": 1675.5641917347668, "flight_max": 1749.4909932252776}
         instance method  value       bound       gap        time         status  proved  iterations  n_columns   lp_bound  nodes  feasible
       real_chile  CG-TS  196.0         NaN       NaN    0.850536 heuristic_stop   False         6.0       70.0 201.333333    NaN      True
       real_chile     CG  196.0  201.333333  2.649007    0.695074      converged    True         4.0       70.0 201.333333    NaN      True

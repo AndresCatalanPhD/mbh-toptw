@@ -1,7 +1,7 @@
 ==============================================================================
 MBH-TOPTW  resumen  2026-10-25 16:37  host=colab-2cpu  gurobi=(13, 0, 3)
 ==============================================================================
-corridas sin error: 408   por campana: {'random': 300, 'benchmark': 60, 'scalability': 24, 'scalability_hard': 21, 'real': 3}
+runs without error: 408   by campaign: {'random': 300, 'benchmark': 60, 'scalability': 24, 'scalability_hard': 21, 'real': 3}
 
 --- T2 benchmark ---
 instance  milp_value  milp_time  milp_gap  cg_value  cg_time  cg_ub  cg_gap  cg_proved  ts_value  ts_time  ts_gap
@@ -25,8 +25,8 @@ instance  milp_value  milp_time  milp_gap  cg_value  cg_time  cg_ub  cg_gap  cg_
     pr18       187.0      70.57      0.00     187.0    22.01 189.67    0.00       True     184.0     7.27    1.60
     pr19       240.0    3600.19      6.61     248.0  1293.58 248.00    0.00       True     239.0     7.61    3.63
     pr20       380.0    3600.28      5.94     391.0  1438.52 394.00    0.76       True     384.0    25.83    2.54
-tests (tiempo): {'n': 20, 'wilcoxon_CG_faster_than_MILP': 0.00013065338134765625, 'wilcoxon_TS_faster_than_CG': 3.147125244140625e-05, 'friedman': {'chi2': 12.399999999999984, 'p': 0.0020294306362957505, 'avg_rank': {'MILP': 2.5, 'CG': 2.1, 'CG-TS': 1.4}, 'CD': 0.7409216557774513, 'n': 20}}
-tests (valor): {'n': 20, 'wilcoxon_CG_faster_than_MILP': 0.958984375, 'wilcoxon_TS_faster_than_CG': 0.00043427678329110883, 'friedman': {'chi2': 9.024999999999999, 'p': 0.01097099836693149, 'avg_rank': {'MILP': 1.875, 'CG': 1.6, 'CG-TS': 2.525}, 'CD': 0.7409216557774513, 'n': 20}}
+tests (time): {'n': 20, 'wilcoxon_CG_faster_than_MILP': 0.00013065338134765625, 'wilcoxon_TS_faster_than_CG': 3.147125244140625e-05, 'friedman': {'chi2': 12.399999999999984, 'p': 0.0020294306362957505, 'avg_rank': {'MILP': 2.5, 'CG': 2.1, 'CG-TS': 1.4}, 'CD': 0.7409216557774513, 'n': 20}}
+tests (value): {'n': 20, 'wilcoxon_CG_faster_than_MILP': 0.958984375, 'wilcoxon_TS_faster_than_CG': 0.00043427678329110883, 'friedman': {'chi2': 9.024999999999999, 'p': 0.01097099836693149, 'avg_rank': {'MILP': 1.875, 'CG': 1.6, 'CG-TS': 2.525}, 'CD': 0.7409216557774513, 'n': 20}}
 CG >= MILP value in 16/20 instances; CG-TS mean gap to best UB = 1.69% (max 4.23%); CG mean gap = 0.59%
 
 --- T3_scalability (pr02 family, 3 aircraft) ---
@@ -80,8 +80,8 @@ scenario  R   V  D  n  milp_time  milp_sd  milp_gap  cg_time  cg_sd  cg_gap  ts_
    rnd18  2 144  6  5    1800.01     0.01      7.73  1803.82   2.66    7.16    68.39  53.78    8.39
    rnd19  3 216  6  5    1800.05     0.03      8.88  1813.68   2.95   11.64   163.61 104.65   12.65
    rnd20  4 288  6  5    1800.17     0.24      9.48  1813.72   2.87   11.80   137.39  59.86   12.24
-tests (tiempo): {'n': 100, 'wilcoxon_CG_faster_than_MILP': 0.999999999988107, 'wilcoxon_TS_faster_than_CG': 3.155803020775513e-18, 'friedman': {'chi2': 156.65999999999994, 'p': 9.587673421210482e-35, 'avg_rank': {'MILP': 2.01, 'CG': 2.88, 'CG-TS': 1.11}, 'CD': 0.33135023766401617, 'n': 100}}
-tests (valor): {'n': 100, 'wilcoxon_CG_faster_than_MILP': 0.019954049491045834, 'wilcoxon_TS_faster_than_CG': 2.89086605685844e-06, 'friedman': {'chi2': 31.22000000000007, 'p': 1.662122916965673e-07, 'avg_rank': {'MILP': 1.71, 'CG': 1.84, 'CG-TS': 2.45}, 'CD': 0.33135023766401617, 'n': 100}}
+tests (time): {'n': 100, 'wilcoxon_CG_faster_than_MILP': 0.999999999988107, 'wilcoxon_TS_faster_than_CG': 3.155803020775513e-18, 'friedman': {'chi2': 156.65999999999994, 'p': 9.587673421210482e-35, 'avg_rank': {'MILP': 2.01, 'CG': 2.88, 'CG-TS': 1.11}, 'CD': 0.33135023766401617, 'n': 100}}
+tests (value): {'n': 100, 'wilcoxon_CG_faster_than_MILP': 0.019954049491045834, 'wilcoxon_TS_faster_than_CG': 2.89086605685844e-06, 'friedman': {'chi2': 31.22000000000007, 'p': 1.662122916965673e-07, 'avg_rank': {'MILP': 1.71, 'CG': 1.84, 'CG-TS': 2.45}, 'CD': 0.33135023766401617, 'n': 100}}
         mean_gap  max_gap  mean_time    n
 method                                   
 CG          7.17    17.14    1515.90  100

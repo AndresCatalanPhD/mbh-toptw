@@ -22,15 +22,14 @@ code/mbh_core.py             model, route evaluation, MILP, column generation, T
 code/mbh_instances.py        instance generators (heterogeneous profiles, scalability, random, real instance)
 code/mbh_experiments.py      campaign driver with checkpointing, statistics, LaTeX export
 code/run_campaign.py         command-line campaign (PC with Gurobi)
-code/MBH_Experiments_Colab.ipynb   the notebook used for the experiments (Google Colab + Gurobi WLS licence)
-code/MBH_case_study_v2_Colab.ipynb the notebook that rebuilds and solves the case study (version 2)
+code/MBH_Experiments_Colab.ipynb   benchmark, scalability and randomized campaigns, and the eight-MPA case study (Google Colab + Gurobi WLS licence)
+code/MBH_case_studies_Colab.ipynb   rebuilds and solves both case studies (eight MPAs and all 28 Chilean MPAs) and computes the relaxation bound
+code/MBH_cgts_seeds_Colab.ipynb     CG-TS with five random seeds (variability study)
 code/mbh_enumerate.py        complete enumeration of the optimal plans of the case study
 code/case_sensitivity.py     sensitivity analysis of the case study (Table 10 of the paper), by complete enumeration
 code/real_chile_large_sectors.json  sectors of the extended case study (all 28 Chilean MPAs in the WDPA)
 code/run_case_large.py       runs MILP, CG and CG-TS on the extended case study on a local computer
-code/MBH_case_large_Colab.ipynb   the same on Google Colab
 code/case_large_bound.py     relaxation bound of the extended case study (Table 11 of the paper)
-code/MBH_revision_runs.ipynb      reruns both case studies with the strict daylight rule and CG-TS with five seeds
 code/test_*.py               tests against complete enumeration and a solver-free check of the model structure
 results/runs_clean.csv       one row per run (411 runs): value, bound, gap, time, status, iterations, columns
 results/routes/              the routes of every run (JSON)
@@ -69,7 +68,15 @@ python case_sensitivity.py ../results/real_instance   # sensitivity analysis of 
 python run_campaign.py --inst ../instances --out ../results_new --campaigns benchmark scalability random
 ```
 
-The notebook `MBH_Experiments_Colab.ipynb` runs the same campaign on Google Colab with checkpointing to Google Drive.
+The notebooks in `code/` run the same experiments on Google Colab with checkpointing to Google Drive. They download the code and the
+instances from this repository, so they need only a Gurobi WLS licence (Colab Secrets or a `gurobi.lic` file in Drive).
+
+## Changes in version 1.4.1
+
+- The Colab notebooks are rewritten in English and are self-contained: they download the code and instances from this repository.
+  The three earlier case-study notebooks are replaced by `MBH_case_studies_Colab.ipynb` (both case studies, complete enumeration,
+  relaxation bound) and `MBH_cgts_seeds_Colab.ipynb` (five seeds), which run the final model of version 1.4.
+- Labels in the summary files of `results/` are in English. No result changes.
 
 ## Changes in version 1.4 (revision)
 
